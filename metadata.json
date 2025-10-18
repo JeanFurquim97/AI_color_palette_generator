@@ -1,0 +1,5 @@
+{
+  "name": "AI Color Palette Generator",
+  "description": "Generate beautiful color palettes from a text description using AI. Describe a mood, style, or theme, and get a matching palette with 3 to 8 colors. Easily copy the hex codes for your projects.",
+  "requestFramePermissions": []
+}
